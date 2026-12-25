@@ -4,10 +4,10 @@
       "kind": "odata-v4",
       "model": "srv/external/API_PURCHASEORDER_2",
       "credentials": {
-        "url": "https://sandbox.api.sap.com/sap/opu/odata4/sap/api_purchaseorder_2/srvd_a2x/sap/purchaseorder/0001",
-        "headers": {
-          "APIKey": "aaCnTGfvdKQVNwgnD1uLjik1IfPg2Pp6"
-        },
+        "url": "http://vhjbxsbxci.sap.corp.jabil.org:8011/sap/opu/odata4/sap/api_purchaseorder_2/srvd_a2x/sap/purchaseorder/0001",
+        "authentication": "BasicAuthentication",
+        "username": "4479258",
+        "password": "SupriyaMaya#@321",
         "csrf": true,
         "csrfInBatch": true
       }
