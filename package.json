@@ -1,0 +1,28 @@
+{
+  "name": "purchaseorder",
+  "version": "1.0.0",
+  "type": "module",
+  "dependencies": {
+    "@sap/cds": "^10",
+    "@sap-cloud-sdk/connectivity": "^4",
+    "@sap-cloud-sdk/http-client": "^4",
+    "@sap-cloud-sdk/resilience": "^4"
+  },
+  "devDependencies": {
+    "@cap-js/sqlite": "^3"
+  },
+  "scripts": {
+    "start": "cds-serve"
+  },
+  "private": true,
+"cds": {
+  "requires": {
+    "API_PURCHASEORDER_2": {
+      "kind": "odata-v4",
+      "model": "srv/external/API_PURCHASEORDER_2.csn"
+    }
+  }
+}
+
+
+}
