@@ -1,0 +1,16 @@
+{
+  "requires": {
+    "API_PURCHASEORDER_2": {
+      "kind": "odata-v4",
+      "model": "srv/external/API_PURCHASEORDER_2",
+      "credentials": {
+        "url": "https://sandbox.api.sap.com/sap/opu/odata4/sap/api_purchaseorder_2/srvd_a2x/sap/purchaseorder/0001",
+        "headers": {
+          "APIKey": "aaCnTGfvdKQVNwgnD1uLjik1IfPg2Pp6"
+        },
+        "csrf": true,
+        "csrfInBatch": true
+      }
+    }
+  }
+}
